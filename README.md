@@ -57,7 +57,7 @@ Construindo pipelines ETL/ELT ponta a ponta, Data Lakes em Parquet e arquitetura
 
 | Projeto | Foco & Stack | Destaques |
 | :--- | :--- | :--- |
-| [**tcc-medallion-duckdb-parquet**](https://github.com/guilhermeLuzDev/tcc-medallion-duckdb-parquet) | `Python` · `DuckDB` · `Parquet` · `SQLite` · `Pandas` | 9,55M de registros (NYC TLC), -89% em disco (ZSTD), speedup de 45×–151× (Silver) e até 1.124× (Gold) com análise de `EXPLAIN ANALYZE`. |
+| [**tcc-medallion-duckdb-parquet**](https://github.com/guilhermeLuzDev/tcc-medallion-duckdb-parquet) | `Python` · `DuckDB` · `Parquet` · `SQLite` · `Pandas` | 9,55M de registros (NYC TLC), -89% em disco (ZSTD), speedup de 45× a 151× (Silver) e até 1.124× (Gold) com análise de `EXPLAIN ANALYZE`. |
 | **Public Spending Audit Lakehouse** *(próximo projeto)* | `PySpark` · `Airflow` · `MinIO` · `Delta Lake` · `Docker` | Pipeline de auditoria contínua de gastos públicos com testes automatizados (`pytest`) e CI via GitHub Actions. |
 | [**sistemas-distribuidos**](https://github.com/guilhermeLuzDev/sistemas-distribuidos) | `Python` · `MinIO (S3)` · `RabbitMQ` · `Redis` · `Docker` | Arquitetura distribuída conteinerizada com armazenamento de objetos S3-compatível, mensageria e cache. |
 | [**chaos-engineering-observability**](https://github.com/guilhermeLuzDev/chaos-engineering-observability) | `Python` · `FastAPI` · `Prometheus` · `Grafana` · `Docker` | Experimento prático de observabilidade, métricas e resiliência com Circuit Breaker e Toxiproxy. |
