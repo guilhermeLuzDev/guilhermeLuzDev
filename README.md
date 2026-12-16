@@ -4,9 +4,6 @@
 
 **Data Analyst & Aspiring Data Engineer** · Recife, PE, Brasil  
 Construindo pipelines ETL/ELT ponta a ponta, Data Lakes em Parquet e arquiteturas analíticas escaláveis.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermecarluz/)
-
 </div>
 
 ---
