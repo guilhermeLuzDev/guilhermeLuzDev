@@ -15,7 +15,7 @@ Construindo pipelines ETL/ELT ponta a ponta, Data Lakes em Parquet e arquitetura
 
 - Atualmente **Data Analyst no Grupo Moura** (promovido após 1 ano de estágio), com atuação voltada para **Engenharia de Dados e Analytics Engineering** em Auditoria Interna.
 - Experiência prática estruturando **Data Lake em Azure Blob Storage (Parquet)** com **DuckDB**, pipelines em **Python + SQL** processando **20M+ registros**, orquestração com **Prefect**, automação via **Microsoft Graph API**, **Docker** e **CI/CD no Azure DevOps**.
-- Graduando em **Análise e Desenvolvimento de Sistemas** no **IFPE — Campus Jaboatão** (previsão: Abr/2027), com TCC focado em benchmark empírico da **Arquitetura Medalhão (DuckDB + Apache Parquet)**.
+- Graduando em **Análise e Desenvolvimento de Sistemas** no **IFPE (Campus Jaboatão)** (previsão: Abr/2027), com TCC focado em benchmark empírico da **Arquitetura Medalhão (DuckDB + Apache Parquet)**.
 - Foco atual: aprofundando **PySpark**, **Apache Airflow**, **Delta Lake** e **Engenharia de Dados em Nuvem**.
 
 ---
@@ -42,7 +42,7 @@ Construindo pipelines ETL/ELT ponta a ponta, Data Lakes em Parquet e arquitetura
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 
 **Analytics, BI & Automação**  
-![Power BI](https://img.shields.io/badge/Power_BI_(DAX_·_PQ_·_HTML)-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI_(DAX_·_PQ_·_HTML%2FCSS)-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat-square&logo=microsoft&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
@@ -66,11 +66,11 @@ Construindo pipelines ETL/ELT ponta a ponta, Data Lakes em Parquet e arquitetura
 
 ### Certificações
 
-- **Academy Accreditation – Databricks Fundamentals** — *Databricks* (Ago 2026)
-- **Knowledge Badge – Get Started with Lakebase** — *Databricks* (Ago 2026)
-- **AWS Academy Graduate – Cloud Foundations** — *Amazon Web Services* (Jun 2026)
-- **Software Engineer Intern Certificate (SQL & Problem Solving)** — *HackerRank* (Ago 2025)
-- **Python Essentials 1** — *Cisco* (Fev 2025)
+- **Academy Accreditation - Databricks Fundamentals** (Databricks, Ago 2026)
+- **Knowledge Badge - Get Started with Lakebase** (Databricks, Ago 2026)
+- **AWS Academy Graduate - Cloud Foundations** (Amazon Web Services, Jun 2026)
+- **Software Engineer Intern Certificate (SQL & Problem Solving)** (HackerRank, Ago 2025)
+- **Python Essentials 1** (Cisco, Fev 2025)
 
 ---
 
