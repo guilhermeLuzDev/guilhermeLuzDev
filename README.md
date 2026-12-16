@@ -6,7 +6,6 @@
 Construindo pipelines ETL/ELT ponta a ponta, Data Lakes em Parquet e arquiteturas analíticas escaláveis.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermecarluz/)
-[![Gmail](https://img.shields.io/badge/guilhermecarlos44@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermecarlos44@gmail.com)
 
 </div>
 
