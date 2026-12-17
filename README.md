@@ -72,9 +72,3 @@ Construindo pipelines ETL/ELT ponta a ponta, Data Lakes em Parquet e arquitetura
 - **Python Essentials 1** (Cisco, Fev 2025)
 
 ---
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=guilhermeLuzDev&show_icons=true&theme=transparent&hide_border=true&title_color=1D4ED8&icon_color=1D4ED8&text_color=64748B)
-
-</div>
