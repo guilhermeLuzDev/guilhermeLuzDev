@@ -1,8 +1,6 @@
 <div align="center">
 
-# Olá, eu sou o Guilherme Carlos da Luz
-
-**Transformo dados brutos em pipelines confiáveis, arquiteturas escaláveis e decisões reais.**
+# Opa, sou Guilherme.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermecarluz/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermecarlos44@gmail.com)
