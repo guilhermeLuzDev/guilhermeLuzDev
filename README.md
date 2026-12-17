@@ -47,6 +47,7 @@ Construindo pipelines ETL/ELT ponta a ponta, Data Lakes em Parquet e arquitetura
 **Em Estudo / Laboratório**  
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 
 ---
 
@@ -56,6 +57,7 @@ Construindo pipelines ETL/ELT ponta a ponta, Data Lakes em Parquet e arquitetura
 | :--- | :--- | :--- |
 | [**tcc-medallion-duckdb-parquet**](https://github.com/guilhermeLuzDev/tcc-medallion-duckdb-parquet) | `Python` · `DuckDB` · `Parquet` · `SQLite` · `Pandas` | 9,55M de registros (NYC TLC), -89% em disco (ZSTD), speedup de 45× a 151× (Silver) e até 1.124× (Gold) com análise de `EXPLAIN ANALYZE`. |
 | [**public-spending-audit-lakehouse**](https://github.com/guilhermeLuzDev/public-spending-audit-lakehouse) | `PySpark` · `Airflow` · `MinIO` · `Docker` · `CI/CD` | Pipeline de auditoria contínua de gastos públicos (CEAP) com 4 regras automatizadas, Data Quality Gate, `pytest` e GitHub Actions. |
+| [**olist-ecommerce-analytics-lakehouse**](https://github.com/guilhermeLuzDev/olist-ecommerce-analytics-lakehouse) | `PySpark` · `dbt` · `Airflow` · `DuckDB` · `API BCB` | Lakehouse de E-Commerce (Olist) enriquecido com PTAX/Selic do Banco Central, modelagem Star Schema (Kimball) no dbt e CI no GitHub Actions. |
 | [**sistemas-distribuidos**](https://github.com/guilhermeLuzDev/sistemas-distribuidos) | `Python` · `MinIO (S3)` · `RabbitMQ` · `Redis` · `Docker` | Arquitetura distribuída conteinerizada com armazenamento de objetos S3-compatível, mensageria e cache. |
 | [**chaos-engineering-observability**](https://github.com/guilhermeLuzDev/chaos-engineering-observability) | `Python` · `FastAPI` · `Prometheus` · `Grafana` · `Docker` | Experimento prático de observabilidade, métricas e resiliência com Circuit Breaker e Toxiproxy. |
 
