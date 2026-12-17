@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou o Guilherme Carlos da Luz
+# Opa, me chamo Guilherme!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermecarluz/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermecarlos44@gmail.com)
