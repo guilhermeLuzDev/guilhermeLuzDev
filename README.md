@@ -45,4 +45,4 @@
 | :--- | :--- | :--- |
 | [**tcc-medallion-duckdb-parquet**](https://github.com/guilhermeLuzDev/tcc-medallion-duckdb-parquet) | Benchmark da Arquitetura Medalhão sobre 9,55M de registros reais (NYC TLC): -89% em disco (ZSTD), speedups de até 1.124x e análise de `EXPLAIN ANALYZE`. | `Python` `DuckDB` `Parquet` `SQLite` |
 | [**public-spending-audit-lakehouse**](https://github.com/guilhermeLuzDev/public-spending-audit-lakehouse) | Auditoria contínua de gastos públicos (CEAP) com 4 regras automatizadas de anomalias, Data Quality Gate, `pytest` e GitHub Actions CI. | `PySpark` `Airflow` `MinIO` `Docker` |
-| [**olist-ecommerce-analytics-lakehouse**](https://github.com/guilhermeLuzDev/olist-ecommerce-analytics-lakehouse) | Lakehouse de E-Commerce (Olist) enriquecido com API do Banco Central (PTAX/Selic) e modelado em Star Schema (Kimball). | `PySpark` `dbt` `Airflow` `DuckDB` |
+| [**olist-ecommerce-analytics-lakehouse**](https://github.com/guilhermeLuzDev/olist-ecommerce-analytics-lakehouse) | Lakehouse de E-Commerce (Olist) enriquecido com API do Banco Central (PTAX/Selic) e modelado em Star Schema. | `PySpark` `dbt` `Airflow` `DuckDB` |
